@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #080A12;
+  color: #F8F6F0;
+  font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'GFS Didot', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080A12;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A1B3F;
+  border-radius: 3px;
+  border: 1px solid rgba(216, 189, 138, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D8BD8A;
+}
+
+/* Cosmic Glassmorphism */
+.cosmic-card {
+  background: rgba(23, 16, 31, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(216, 189, 138, 0.18);
+  box-shadow: 0 12px 40px -10px rgba(0, 0, 0, 0.7);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cosmic-card:hover {
+  border-color: rgba(216, 189, 138, 0.45);
+  box-shadow: 0 16px 48px -10px rgba(42, 27, 63, 0.5), 0 0 20px rgba(216, 189, 138, 0.15);
+}
+
+/* Starlight Glow Elements */
+.gold-glow {
+  text-shadow: 0 0 20px rgba(216, 189, 138, 0.4);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(216, 189, 138, 0.25);
+}
+
+/* Custom Gold Button */
+.btn-gold {
+  background: linear-gradient(135deg, #F8F6F0 0%, #D8BD8A 50%, #B89B62 100%);
+  color: #080A12;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gold:hover {
+  box-shadow: 0 0 25px rgba(216, 189, 138, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-cosmic-ghost {
+  background: rgba(42, 27, 63, 0.3);
+  border: 1px solid rgba(216, 189, 138, 0.3);
+  color: #F8F6F0;
+  transition: all 0.3s ease;
+}
+
+.btn-cosmic-ghost:hover {
+  background: rgba(42, 27, 63, 0.6);
+  border-color: #D8BD8A;
+  color: #D8BD8A;
+}
+
+/* Celestial Orbit Ring */
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-orbit {
+  animation: orbitSpin 80s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: orbitSpin 100s linear infinite reverse;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
