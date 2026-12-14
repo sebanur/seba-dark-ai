@@ -47,4 +47,4 @@ SEBA AI is designed for entertainment, self-reflection, and personal exploration
 **SEBA AI – Shine in Your Own Time.**  
 _Discover yourself. Understand your journey. Shine in your own time._
 
-![SEBA DARK Demo](./sebadark.gif)
+![SEBA AI Demo](./sebadark.gif)
